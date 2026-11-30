@@ -28,6 +28,8 @@ Folded into the wave-2 queue (register rows F-all-page-draft-unpublished-f6f160 
 3. Round 3: unsupported claims cut (every cut quoted in the REVIEW packets), broken links replaced with verified live URLs (each re-fetched 2026-11-24), VOICE-DNA short-sentence pass, fresh-eyes reader (GLM-5.3-Flash): 17 findings, 11 fixed, 6 left (documented in used-inventory-refresh-REVIEW.md). page_gate PASS x4.
 4. Codex adversarial re-runs on work-macbook (gpt-5.6-sol codex exec): r3 FAIL, r4 FAIL, r5 FAIL -> fixes applied each round -> r6 PASS, 4 of 4 pages, all checks (brain/reports/mot3708-used-carroll-2026-11-24-codex-adversarial-r6-2026-11-24.md, commit cd46f78). Batch ready for owner review.
 
+5. Round 7 (2026-11-30, reviewer jeeves fix round on kanban t_4e3e51a8): /under-20k.html was 404 on www.motorinnautogroup.com — the group host where all target slugs live (earlier sweeps fetched the brand host). Under-$20,000 sentence + link dropped from used-inventory-refresh, used-suvs-refresh and used-car-dealer-carroll-iowa (drafts, _pages copies and 02_fragment.html files, byte-consistent); REVIEW packets carry dated correction notes; all 23 unique batch links re-fetched 200 on the group host; page_gate PASS x4. Addendum: brain/reports/mot3708-used-carroll-2026-11-24-codex-adversarial-r7-addendum-2026-11-30.md.
+
 ## Decisions Spencer owns (3 per page, in each REVIEW packet)
 1. Copy OK for the live page replacement (listings module untouched)?
 2. Keep or cut the dated "most-viewed vehicles (Nov 9-15)" VDP section?

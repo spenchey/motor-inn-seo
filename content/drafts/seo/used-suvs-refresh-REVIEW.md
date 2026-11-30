@@ -51,3 +51,5 @@ fresh-eyes reader (GLM-5.3-Flash on spark-a664:8888, brief+draft only, 2026-11-2
 3. OK to name the RAV4 Hybrid and Grand Highlander Hybrid as recent examples, with the publish-time freshness check?
 
 Round-5 update (codex adversarial r4 FAIL - one-obvious-next-step rule only; claims/links/meta passed): each page restructured to a single phone CTA, early and repeated once; all other sections made declarative with inline links.
+
+- Correction 2026-11-30 (reviewer jeeves, t_4e3e51a8): the /under-20k.html "200 on 2026-11-24" line above was fetched against www.motorinnofcarroll.com; the page is 404 on www.motorinnautogroup.com, the host where this package's target slugs live. The under-$20,000 link was removed from this draft and its bundled fragment; wording now starts from /paymentcalc.aspx. See brain/reports/mot3708-used-carroll-2026-11-24-codex-adversarial-r7-addendum-2026-11-30.md.

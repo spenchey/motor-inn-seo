@@ -18,7 +18,7 @@ Motor Inn Auto Group is a used car dealer at 1526 Le Clark Road in Carroll, Iowa
 
 ## What used vehicles are in stock?
 
-The [used inventory page](/used-inventory) lists what is at the store today, and each vehicle card carries that unit's listed details. The lists split by type: [used cars](/searchused.aspx?BodyStyle=Car), [used SUVs](/searchused.aspx?BodyStyle=SUV), [used trucks](/searchused.aspx?BodyStyle=Truck), [used vans](/searchused.aspx?BodyStyle=Van) and [vehicles under $20,000](/under-20k.html).
+The [used inventory page](/used-inventory) lists what is at the store today, and each vehicle card carries that unit's listed details. The lists split by type: [used cars](/searchused.aspx?BodyStyle=Car), [used SUVs](/searchused.aspx?BodyStyle=SUV), [used trucks](/searchused.aspx?BodyStyle=Truck) and [used vans](/searchused.aspx?BodyStyle=Van).
 
 Two used vehicles drew the most site views the week of November 9-15, 2026. One was a [2017 Toyota RAV4 Hybrid XLE](/used-Carroll-2017-Toyota-RAV4+Hybrid-XLE-JTMRJREV6HD099831). The other was a [2024 Toyota Grand Highlander Hybrid MAX Platinum](/used-Carroll-2024-Toyota-Grand+Highlander-Hybrid+MAX+Platinum-5TDADAB57RS001101).
 

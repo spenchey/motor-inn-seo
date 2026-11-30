@@ -26,7 +26,7 @@ Two used vehicles drew the most site views the week of November 9-15, 2026. Both
 
 ## How can I set a budget before I visit?
 
-The [vehicles under $20,000](/under-20k.html) list groups the used vehicles priced under $20,000 in one place, and the [payment calculator](/paymentcalc.aspx) tests a monthly range. Figures on a particular vehicle come from a call about that unit.
+The [payment calculator](/paymentcalc.aspx) tests a monthly range. Figures on a particular vehicle come from a call about that unit.
 
 ## What about my current vehicle?
 

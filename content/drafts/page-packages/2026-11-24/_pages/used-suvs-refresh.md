@@ -36,4 +36,4 @@ The [test-drive scheduling form](/testdrive.aspx?type=Used) handles it online. O
 
 ## What if my budget has a firm ceiling?
 
-The [vehicles under $20,000](/under-20k.html) list and the [payment calculator](/paymentcalc.aspx) cover the numbers side. The [trade-in page](/trade.aspx) explains how a current vehicle factors into them.
+The [payment calculator](/paymentcalc.aspx) covers the numbers side. The [trade-in page](/trade.aspx) explains how a current vehicle factors into them.
