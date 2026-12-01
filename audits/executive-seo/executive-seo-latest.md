@@ -1,1 +1,1 @@
-executive-seo-2026-11.md
+executive-seo-2026-12.md
