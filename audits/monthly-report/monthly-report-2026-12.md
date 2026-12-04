@@ -135,6 +135,19 @@ _(Carried forward from last month's report; this build does not re-derive strate
 
 ---
 
+### Industry Benchmarks (context — SmartSites 69-dealer study, TTM Sep 2026)
+
+For scale, not goals — Motor Inn is one store against multi-store dealer portfolios:
+
+- Organic share of sessions: dealers median **24%** of all sessions from organic; Motor Inn November: **10%** (includes paid-heavy mix; paid social is our largest channel by design).
+- AI Overview effect: informational/how-to content drove **92% of lost organic clicks** YoY; how-to CTR fell 2.1% -> 1.4%. Commercial-intent CTR rose 2.3% -> 8.3%. Our gains this month came from commercial pages (used/new inventory, tire special) — the pages AI answers cannot replace.
+- Reviews: review count correlates **0.61** with organic clicks (stronger than domain rating); stores past 1,000 reviews take ~7x the profile calls. Our primary listing: 270 reviews / 4.6 and accelerating (+9 in one week, mid-Nov).
+- Content that grew in 2026: numbered buying guides, exact-number vehicle attribute pages, first-party pricing data — none answerable by an AI Overview because the answer lives on the lot.
+
+Sources: exa pull 2026-12-03 — smartsites.com/blog/automotive-seo/ (69-dealer study); authorityspecialist.com powersports dealer SEO statistics 2026; am-online.com UpShift Dealership League Table.
+
+---
+
 ### Data Notes
 
 - GA4 property: 364125348; windows 2026-11-01..2026-11-30 vs 2026-10-01..2026-10-31
